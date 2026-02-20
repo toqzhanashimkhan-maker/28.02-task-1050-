@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="jv.css">
+</head>
+<body>
+<div class="container" id="box">
+    <div class="card">
+        <div class="vote">
+            <button class="plus">+</button>
+            <span>12</span>
+            <button class="minus">-</button>
+        </div>
+        <div class="main">
+            <div class="header">
+                <img src="https://i.pravatar.cc/100?img=32" class="avatar">
+                <span class="name">amyrobson</span>
+                <span class="date">1 month ago</span>
+                <button class="btn">Reply</button>
+            </div>
+            <p class="text">Impressive! Though it seems the drag feature could be improved. But overall it looks incredible.</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="vote">
+            <button class="plus">+</button>
+            <span>5</span>
+            <button class="minus">-</button>
+        </div>
+        <div class="main">
+            <div class="header">
+                <img src="https://i.pravatar.cc/100?img=12" class="avatar">
+                <span class="name">maxblagun</span>
+                <span class="date">2 weeks ago</span>
+                <button class="btn">Reply</button>
+            </div>
+            <p class="text">Woah, your project looks awesome! How long have you been coding for? I’m still new, but think I want to dive into React as well soon.</p>
+        </div>
+    </div>
+
+    <div class="replies">
+        <div class="card">
+            <div class="vote">
+                <button class="plus">+</button>
+                <span>4</span>
+                <button class="minus">-</button>
+            </div>
+            <div class="main">
+                <div class="header">
+                    <img src="https://i.pravatar.cc/100?img=53" class="avatar">
+                    <span class="name">ramsesmiron</span>
+                    <span class="date">1 week ago</span>
+                    <button class="btn">Reply</button>
+                </div>
+                <p class="text"><span class="mention">@maxblagun</span> If you’re still new, I’d recommend focusing on the fundamentals.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="vote">
+                <button class="plus">+</button>
+                <span>2</span>
+                <button class="minus">-</button>
+            </div>
+            <div class="main">
+                <div class="header">
+                    <img src="https://i.pravatar.cc/100?img=57" class="avatar">
+                    <span class="name">juliusomo</span>
+                    <span class="badge">you</span>
+                    <span class="date">2 days ago</span>
+                    <button class="btn del">Delete</button>
+                    <button class="btn">Edit</button>
+                </div>
+                <p class="text"><span class="mention">@ramsesmiron</span> I couldn’t agree more. Everything moves so fast.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="input-box">
+    <img src="https://i.pravatar.cc/100?img=57" class="avatar">
+    <textarea id="msg" placeholder="Add a comment..."></textarea>
+    <button class="send" id="sendBtn">SEND</button>
+</div>
+
+<script src="jv.js"></script>
+</body>
+</html>
